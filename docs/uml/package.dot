@@ -1,0 +1,1 @@
+digraph G { graph [bgcolor="white",pad="0.2",ranksep="0.35"]; node [shape=box,style="rounded,filled",fillcolor="#edf3fa",color="#314b70",fontname="Arial",fontsize=11]; edge [color="#52677f",fontname="Arial",fontsize=9]; cli -> {git_ops parser analyzer refactor uml report} [style=dashed]; analyzer -> parser [style=dashed]; uml -> parser [style=dashed]; }

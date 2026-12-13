@@ -1,0 +1,17 @@
+@startuml
+package cli
+package git_ops
+package parser
+package analyzer
+package refactor
+package uml
+package report
+cli ..> git_ops
+cli ..> parser
+cli ..> analyzer
+cli ..> refactor
+cli ..> uml
+cli ..> report
+analyzer ..> parser : consumes model
+uml ..> parser : consumes model
+@enduml

@@ -1,0 +1,14 @@
+@startuml
+[*] --> Idle
+Idle --> Parsing : analyze
+Parsing --> Diagramming : model built / log skipped files
+Diagramming --> Analyzing : UML written
+Analyzing --> Reporting : metrics and smells
+Reporting --> Completed : files saved
+Parsing --> Failed : fatal error
+Diagramming --> Failed : write error
+Analyzing --> Failed : configuration error
+Reporting --> Failed : write error
+Completed --> [*]
+Failed --> [*]
+@enduml

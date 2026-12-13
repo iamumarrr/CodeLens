@@ -1,0 +1,21 @@
+@startuml
+actor Developer
+participant CLI
+participant Parser
+participant RefactorCommand
+participant Journal
+participant Source
+Developer -> CLI : rename / extract
+CLI -> Parser : before metrics
+CLI -> RefactorCommand : execute(file,journal)
+RefactorCommand -> Source : read
+RefactorCommand -> RefactorCommand : transform + compile
+RefactorCommand -> Journal : save original + hash
+RefactorCommand -> Source : write new source
+CLI -> Parser : after metrics
+CLI --> Developer : comparison
+Developer -> CLI : undo
+CLI -> RefactorCommand : undo
+RefactorCommand -> Journal : read
+RefactorCommand -> Source : verify hash, restore
+@enduml

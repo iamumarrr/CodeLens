@@ -1,0 +1,28 @@
+@startuml
+robust "CLI" as C
+robust "Parser" as P
+robust "UML" as U
+robust "Analyzer" as A
+robust "Report" as R
+@0
+C is Idle
+P is Idle
+U is Idle
+A is Idle
+R is Idle
+@1
+C is Busy
+P is Parsing
+@2
+P is Idle
+U is Writing
+@3
+U is Idle
+A is Computing
+@4
+A is Idle
+R is Writing
+@5
+R is Idle
+C is Done
+@enduml

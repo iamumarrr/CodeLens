@@ -1,0 +1,20 @@
+@startuml
+actor Developer
+participant CLI
+participant RepoManager
+participant PythonParser
+participant SmellDetector
+participant DiagramGenerator
+participant Report
+Developer -> CLI : clone(url,target)
+CLI -> RepoManager : clone
+RepoManager --> CLI : result
+Developer -> CLI : analyze(target)
+CLI -> PythonParser : parse(target)
+PythonParser --> CLI : Project + errors
+CLI -> DiagramGenerator : generate(project)
+CLI -> SmellDetector : detect(project)
+SmellDetector --> CLI : findings
+CLI -> Report : write_report(metrics, findings, diagrams)
+CLI --> Developer : report location
+@enduml

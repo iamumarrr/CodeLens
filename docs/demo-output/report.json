@@ -1,0 +1,47 @@
+{
+  "metrics": {
+    "loc": 15,
+    "classes": 3,
+    "methods": 3,
+    "modules": [
+      {
+        "module": "sample",
+        "loc": 15,
+        "classes": 3,
+        "methods": 3,
+        "coupling": 0,
+        "complexities": [
+          {
+            "name": "calculate",
+            "line": 13,
+            "value": 1
+          },
+          {
+            "name": "start",
+            "line": 3,
+            "value": 1
+          },
+          {
+            "name": "__init__",
+            "line": 7,
+            "value": 1
+          }
+        ]
+      }
+    ]
+  },
+  "smells": [
+    {
+      "kind": "Long Method",
+      "module": "sample",
+      "line": 13,
+      "detail": "calculate: 3 lines, CC 1",
+      "suggestion": "Extract Method"
+    }
+  ],
+  "errors": [],
+  "diagrams": [
+    "docs/demo-output/classes.puml",
+    "docs/demo-output/packages.puml"
+  ]
+}

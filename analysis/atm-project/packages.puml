@@ -1,0 +1,36 @@
+@startuml
+package "atm" as atm {
+}
+package "change_password" as change_password {
+}
+package "create_account" as create_account {
+}
+package "deposit" as deposit {
+}
+package "login" as login {
+}
+package "menu1" as menu1 {
+}
+package "menu2" as menu2 {
+}
+package "read_file" as read_file {
+}
+package "show_history" as show_history {
+}
+package "withdraw" as withdraw {
+}
+atm ..> menu1
+change_password ..> read_file
+deposit ..> read_file
+login ..> menu2
+menu1 ..> create_account
+menu1 ..> login
+menu1 ..> menu2
+menu1 ..> read_file
+menu2 ..> change_password
+menu2 ..> deposit
+menu2 ..> show_history
+menu2 ..> withdraw
+show_history ..> read_file
+withdraw ..> read_file
+@enduml

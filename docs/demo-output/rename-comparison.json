@@ -1,0 +1,64 @@
+{
+  "before": {
+    "loc": 15,
+    "classes": 3,
+    "methods": 3,
+    "modules": [
+      {
+        "module": "sample",
+        "loc": 15,
+        "classes": 3,
+        "methods": 3,
+        "coupling": 0,
+        "complexities": [
+          {
+            "name": "calculate",
+            "line": 13,
+            "value": 1
+          },
+          {
+            "name": "start",
+            "line": 3,
+            "value": 1
+          },
+          {
+            "name": "__init__",
+            "line": 7,
+            "value": 1
+          }
+        ]
+      }
+    ]
+  },
+  "after": {
+    "loc": 15,
+    "classes": 3,
+    "methods": 3,
+    "modules": [
+      {
+        "module": "sample",
+        "loc": 15,
+        "classes": 3,
+        "methods": 3,
+        "coupling": 0,
+        "complexities": [
+          {
+            "name": "calculate",
+            "line": 13,
+            "value": 1
+          },
+          {
+            "name": "start",
+            "line": 3,
+            "value": 1
+          },
+          {
+            "name": "__init__",
+            "line": 7,
+            "value": 1
+          }
+        ]
+      }
+    ]
+  }
+}

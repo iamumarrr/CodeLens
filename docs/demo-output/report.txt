@@ -1,0 +1,6 @@
+CodeLens Lite
+LOC: 15 | Classes: 3 | Functions: 3
+Smells: 1
+Long Method | sample:13 | calculate: 3 lines, CC 1 | Extract Method
+Diagram: docs/demo-output/classes.puml
+Diagram: docs/demo-output/packages.puml

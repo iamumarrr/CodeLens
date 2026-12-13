@@ -1,0 +1,31 @@
+@startuml
+class RepoManager
+class ParserFactory
+class PythonParser
+class Project
+class Module
+class SmellDetector
+class LongMethodRule
+class GodClassRule
+class CouplingRule
+class DuplicateRule
+class DiagramGenerator
+abstract class RefactorCommand {
++execute(path, journal)
++undo(journal)
++transform(source)
+}
+class RenameCommand
+class ExtractMethodCommand
+ParserFactory ..> PythonParser : creates
+PythonParser ..> Project : builds
+Project "1" *-- "*" Module
+SmellDetector o-- LongMethodRule
+SmellDetector o-- GodClassRule
+SmellDetector o-- CouplingRule
+SmellDetector o-- DuplicateRule
+SmellDetector ..> Project
+DiagramGenerator ..> Project
+RefactorCommand <|-- RenameCommand
+RefactorCommand <|-- ExtractMethodCommand
+@enduml

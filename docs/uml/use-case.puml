@@ -1,0 +1,20 @@
+@startuml
+left to right direction
+actor Developer
+rectangle CodeLens {
+usecase "Clone / pull / list branches" as G
+usecase "Analyze source" as A
+usecase "Generate UML" as U
+usecase "Detect smells and metrics" as M
+usecase "Write report" as R
+usecase "Apply refactoring" as F
+usecase "Undo refactoring" as D
+}
+Developer --> G
+Developer --> A
+Developer --> F
+Developer --> D
+A ..> U : <<include>>
+A ..> M : <<include>>
+A ..> R : <<include>>
+@enduml
